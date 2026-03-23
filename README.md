@@ -210,6 +210,6 @@ This project serves as a comprehensive introduction to SQL for data analysts, co
 
                                        
 - **Instagram**: (https://www.instagram.com/nawaz.core_/?hl=en)
-- **LinkedIn**:  (https://www.linkedin.com/in/najir](https://www.linkedin.com/in/nawaz-alam-7ba715308/)
+- **LinkedIn**:  (https://www.linkedin.com/in/najir](https://www.linkedin.com/in/nawaz-alam-7ba715308/ )
                                   
 Thank you for your support, and I look forward to connecting with you!
